@@ -38,7 +38,9 @@ Unlike static legal summaries, this is a versioned engineering library that allo
 
 ## Application dates
 
-`DEFAULT_TABLE` holds the date each obligation applies from, as set by Article 113 of Regulation (EU) 2024/1689 after Regulation (EU) 2026/1744 (in force 27 July 2026; dates checked 2026-11-07). The table is data: pass `table=` to `assess` when a later amendment moves a date.
+Last verified against EUR-Lex: 2026-12-01 (Regulation (EU) 2024/1689 [as amended by Regulation (EU) 2026/1744]).
+
+`DEFAULT_TABLE` holds the date each obligation applies from, as set by Article 113 of Regulation (EU) 2024/1689 after Regulation (EU) 2026/1744 (published in the Official Journal 24 July 2026; in force 27 July 2026; dates checked 2026-12-01). The table is data: pass `table=` to `assess` when a later amendment moves a date.
 
 | Obligation | Applies from |
 |---|---|
