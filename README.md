@@ -53,6 +53,10 @@ Last verified against EUR-Lex: 2026-12-01 (Regulation (EU) 2024/1689 [as amended
 
 Articles 43, 49, 72 and 73 fall outside Article 113(c), so on a literal reading they apply from 2026-08-02. They bind a provider through Article 16, whose obligations apply from the high-risk dates above, so the table uses those dates. This reading is not confirmed by official guidance; override the rows if your counsel reads it differently.
 
+## Agent skill
+
+`skill/eu-ai-act-checklist/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It asks the user a short list of questions about their AI system, maps the answers to EU AI Act obligations with their application dates, and prints a checklist report. It runs on its own, with no package install: the obligations table, question flow and report format are in `references/`, and `scripts/assess.py` uses only the Python standard library. Scope: the obligations and dates in this README, last verified against EUR-Lex on 2026-12-01. This is not legal advice. Copy the folder into your agent's skills directory to use it.
+
 ## Legal Disclaimer
 
 Technical aid, not legal advice. Based on Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744. Check [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) and [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) for definitive legal interpretation.
